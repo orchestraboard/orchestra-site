@@ -312,7 +312,7 @@
   .final .alt a { color: var(--muted); }
 
   footer { border-top: 1px solid var(--line); padding: 58px 28px 44px; font-size: 13.5px; background: #070910; }
-  .foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 24px; max-width: 1120px; margin: 0 auto; }
+  .foot-grid { display: grid; grid-template-columns: 2fr repeat(4, 1fr); gap: 24px; max-width: 1120px; margin: 0 auto; }
   .foot-grid h4 { font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); font-weight: 500; margin-bottom: 14px; }
   .foot-grid a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; }
   .foot-grid a:hover { color: var(--ink); }
@@ -696,6 +696,11 @@
       <h4>Works with</h4>
       <a href="https://www.anthropic.com/claude-code">Claude Code</a>
       <a href="https://openai.com/codex">Codex</a>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
     </div>
   </div>
 </footer>
